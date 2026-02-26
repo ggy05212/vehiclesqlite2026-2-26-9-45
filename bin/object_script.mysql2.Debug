@@ -1,0 +1,11 @@
+debug/main.o
+debug/mainwindow.o
+debug/dbuse.o
+debug/ShowFaultTable.o
+debug/ChangeFaultTable.o
+debug/PossibilityDelegate.o
+debug/moc_mainwindow.o
+debug/moc_dbuse.o
+debug/moc_ShowFaultTable.o
+debug/moc_ChangeFaultTable.o
+debug/moc_PossibilityDelegate.o
